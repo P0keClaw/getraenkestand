@@ -1,13 +1,13 @@
 {
   "name": "Getränkestand Kasse",
   "short_name": "Getränkestand",
-  "description": "Offline-Kasse für Getränkestände mit Pfandverwaltung und Kassensturz.",
+  "description": "Kasse für Getränkestände mit Pfand, Team-Sitzung und Kassensturz.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0f1115",
-  "theme_color": "#0f1115",
+  "background_color": "#0d4f3c",
+  "theme_color": "#0d4f3c",
   "lang": "de",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
